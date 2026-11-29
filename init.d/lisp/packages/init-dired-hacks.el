@@ -26,10 +26,10 @@
 (with-eval-after-load 'dired
   (define-key dired-mode-map (kbd "/") dired-filter-map)
 
-  (define-key dired-mode-map (kbd "@@") #'dired-narrow)
-  (define-key dired-mode-map (kbd "@%") #'dired-narrow-regexp)
-  (define-key dired-mode-map (kbd "%@") #'dired-narrow-regexp)
-  (define-key dired-mode-map (kbd "@~") #'dired-narrow-fuzzy)
+  (define-key dired-mode-map (kbd "]]") #'dired-narrow)
+  (define-key dired-mode-map (kbd "]%") #'dired-narrow-regexp)
+  (define-key dired-mode-map (kbd "%]") #'dired-narrow-regexp)
+  (define-key dired-mode-map (kbd "]~") #'dired-narrow-fuzzy)
 
   (define-key dired-mode-map (kbd "; F") #'dired-subtree-insert)
   (define-key dired-mode-map (kbd "; B") #'dired-subtree-remove)
